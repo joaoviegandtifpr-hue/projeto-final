@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quadro Kanban</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Meu Kanban</h1>
+        <p>Organize e acompanhe suas tarefas</p>
+    </header>
+
+    <main>
+        <section class="formulario">
+            <h2 id="tituloFormulario">Cadastrar tarefa</h2>
+
+            <form id="formTarefa">
+                <input type="hidden" id="idTarefa">
+
+                <label for="titulo">Título</label>
+                <input type="text" id="titulo" required>
+
+                <label for="descricao">Descrição</label>
+                <textarea id="descricao" required></textarea>
+
+                <label for="prioridade">Prioridade</label>
+                <select id="prioridade" required>
+                    <option value="">Selecione</option>
+                    <option value="Baixa">Baixa</option>
+                    <option value="Média">Média</option>
+                    <option value="Alta">Alta</option>
+                </select>
+
+                <label for="prazo">Prazo</label>
+                <input type="date" id="prazo" required>
+
+                <div class="botoes-formulario">
+                    <button type="submit" id="botaoSalvar">Cadastrar tarefa</button>
+                    <button type="button" id="botaoCancelar" hidden>Cancelar edição</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="indicadores">
+            <div class="indicador">
+                <h3>Total</h3>
+                <p id="totalTarefas">0</p>
+            </div>
+
+            <div class="indicador">
+                <h3>A fazer</h3>
+                <p id="totalFazer">0</p>
+            </div>
+
+            <div class="indicador">
+                <h3>Em andamento</h3>
+                <p id="totalAndamento">0</p>
+            </div>
+
+            <div class="indicador">
+                <h3>Concluídas</h3>
+                <p id="totalConcluidas">0</p>
+            </div>
+        </section>
+
+        <section class="quadro">
+            <div class="coluna">
+                <h2>A fazer</h2>
+                <div class="lista-tarefas" id="fazer"></div>
+            </div>
+
+            <div class="coluna">
+                <h2>Em andamento</h2>
+                <div class="lista-tarefas" id="andamento"></div>
+            </div>
+
+            <div class="coluna">
+                <h2>Concluídas</h2>
+                <div class="lista-tarefas" id="concluidas"></div>
+            </div>
+        </section>
+
+        <section class="grafico">
+            <h2>Distribuição das tarefas</h2>
+            <div class="area-grafico">
+                <canvas id="graficoTarefas"></canvas>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

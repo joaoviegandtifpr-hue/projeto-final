@@ -1,0 +1,244 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f8;
+    color: #333;
+}
+
+header {
+    background: #7546a8;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.formulario {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.formulario h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+button {
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#botaoSalvar {
+    background: #7546a8;
+    color: white;
+}
+
+#botaoCancelar {
+    background: #777;
+    color: white;
+}
+
+.botoes-formulario {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.indicadores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.indicador {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.indicador h3 {
+    font-size: 15px;
+    color: #666;
+}
+
+.indicador p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #7546a8;
+    margin-top: 10px;
+}
+
+.quadro {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.coluna {
+    background: #e9e5ef;
+    padding: 15px;
+    border-radius: 10px;
+    min-height: 250px;
+}
+
+.coluna h2 {
+    font-size: 19px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.lista-tarefas {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cartao {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #aaa;
+    box-shadow: 0 2px 5px #00000010;
+}
+
+.cartao h3 {
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.cartao p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.cartao small {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.prioridade-Baixa {
+    border-left-color: #28a745;
+}
+
+.prioridade-Média {
+    border-left-color: #e5a000;
+}
+
+.prioridade-Alta {
+    border-left-color: #dc3545;
+}
+
+.acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 12px;
+}
+
+.acoes button {
+    font-size: 12px;
+    padding: 8px;
+    color: white;
+}
+
+.editar {
+    background: #7546a8;
+}
+
+.excluir {
+    background: #dc3545;
+}
+
+.mover {
+    background: #555;
+}
+
+.grafico {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.grafico h2 {
+    margin-bottom: 20px;
+}
+
+.area-grafico {
+    max-width: 450px;
+    margin: auto;
+}
+
+.vazio {
+    text-align: center;
+    color: #888;
+    padding: 20px 5px;
+    font-size: 14px;
+}
+
+@media (max-width: 800px) {
+    .quadro {
+        grid-template-columns: 1fr;
+    }
+
+    .indicadores {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+    .indicadores {
+        grid-template-columns: 1fr;
+    }
+}
